@@ -60,7 +60,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-bottom: 80px;
+  margin-bottom: 5.5%;
 }
 .components-home-heading__border {
   position: absolute;
@@ -81,6 +81,10 @@
   display: block;
   position: absolute;
 }
+.components-gallery__border:hover {
+  opacity: 0.15;
+  transition: opacity .25s;
+}
 
 .components-gallery__body-container {
   width: 62.5%;
@@ -95,6 +99,10 @@
   letter-spacing: 0.1em;
   position: relative;
   z-index: 2;
+}
+.homepage-components__button:hover {
+  opacity: 0.15;
+  transition: opacity .25s;
 }
 .arrow {
   width: 10px;
@@ -122,11 +130,18 @@
 .components-shop__border {
   width: 100%;
   display: block;
-  
+}
+.components-shop__border:hover {
+  opacity: 0.15;
+  transition: opacity .25s;
 }
 .components-shop__body-container {
-  position: absolute;
+  /*position: absolute;*/
   width: 58%;
+}
+
+.components-shop__button {
+  position: absolute;
 }
 
 
@@ -143,12 +158,19 @@
   width: 100%;
   display: block;
   /*position: absolute;*/
-  
 }
 
 .components-experiences__body-container {
   position: absolute;
   width: 58%;
+}
+.components-experiences__button {
+  position: relative;
+  z-index: 1;
+}
+.components-experiences__border:hover {
+  opacity: 0.15;
+  transition: opacity .25s;
 }
 
 
@@ -167,4 +189,13 @@
 }
 .components-ourstory__body-container {
   position: absolute;
+}
+
+.components-ourstory__button {
+  position: relative;
+  z-index: 1;
+}
+.components-ourstory__border:hover {
+  opacity: 0.15;
+  transition: opacity .25s;
 }
