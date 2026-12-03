@@ -24,6 +24,12 @@
         line-height: 12px;
     }
 }
+@media (max-width: 900px) {
+    .homepage-components__header {
+        font-size: 14px;
+        line-height: 16.8px;
+    }
+}
 .homepage-components__caption {
   font-family: "clarendon-text-pro", serif;
   font-weight: 400;
@@ -37,6 +43,12 @@
     font-size: 8px;
     line-height: 12px;
   }
+}
+@media (max-width: 900px) {
+    .homepage-components__caption {
+        font-size: 14px;
+        line-height: 18px;
+    }
 }
 .homepage-components__body {
   font-family: "clarendon-text-pro", serif;
@@ -66,6 +78,11 @@
 }
 .components-home-heading__logo {
   width: 13%;
+}
+@media (max-width: 900px) {
+    .components-home-heading__logo {
+        width: 20%;
+    }
 }
 .components-home-heading {
   position: relative;
