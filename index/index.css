@@ -70,6 +70,12 @@
         line-height: 20px;
     }
 }
+@media (max-width: 800px) {
+    .homepage-components__body {
+        font-size: 12px;
+        line-height: 16px;
+    }
+}
 
 
 /*HEADING-----------------------------------------------------------------*/
@@ -108,14 +114,12 @@
 @media (max-width: 900px) {
     .components-gallery {
         grid-column: 1 / -1;
-        margin-top: 12%;
-        margin-bottom: 12%;
     }
 }
 .components-gallery__border {
   width: 100%;
   display: block;
-  position: absolute;
+  /*position: absolute;*/
 }
 .components-gallery__border:hover {
   opacity: 0.15;
@@ -124,6 +128,7 @@
 
 .components-gallery__body-container {
   width: 62.5%;
+  position: absolute;
 }
 .homepage-components__button {
   text-decoration: none;
