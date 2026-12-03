@@ -18,6 +18,12 @@
   line-height: 16.8px;
   letter-spacing: 2.1px;
 }
+@media (max-width: 1000px) {
+    .homepage-components__header {
+        font-size: 10px;
+        line-height: 12px;
+    }
+}
 .homepage-components__caption {
   font-family: "clarendon-text-pro", serif;
   font-weight: 400;
@@ -44,6 +50,12 @@
     .homepage-components__body {
         font-size: 8px;
         line-height: 12px;
+    }
+}
+@media (max-width: 900px) {
+    .homepage-components__body {
+        font-size: 16px;
+        line-height: 20px;
     }
 }
 
@@ -75,6 +87,13 @@
   justify-content: center;
   align-items: center;
   text-align: center;
+}
+@media (max-width: 900px) {
+    .components-gallery {
+        grid-column: 1 / -1;
+        margin-top: 12%;
+        margin-bottom: 12%;
+    }
 }
 .components-gallery__border {
   width: 100%;
@@ -117,6 +136,11 @@
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   grid-gap: 10px 20px;
+}
+@media (max-width: 900px) {
+    .aside {
+        grid-column: 1 / -1;
+    }
 }
 /*SHOP-----------------------------------------------------------------*/
 .components-shop {
