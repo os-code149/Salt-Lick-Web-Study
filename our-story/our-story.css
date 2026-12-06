@@ -358,6 +358,12 @@ body {
   line-height: 16.8px;
   letter-spacing: 2.1px;
 }
+@media (max-width: 700px) {
+    .ourstory-img-section__titles {
+        font-size: 10px;
+        line-height: 12.8px;
+    }
+}
 .homepage-img-section__caption {
   font-family: "clarendon-text-pro", serif;
   font-weight: 400;
@@ -365,6 +371,18 @@ body {
   font-size: 12px;
   line-height: 14.4px;
   margin-bottom: 0px;
+}
+@media (max-width: 1100px) {
+    .homepage-img-section__caption {
+        font-size: 8px;
+        line-height: 10px;
+    }
+}
+@media (max-width: 700px) {
+    .homepage-img-section__caption {
+        font-size: 6px;
+        line-height: 8px;
+    }
 }
 
 .ourstory-img-section--hilltop {
