@@ -559,7 +559,7 @@ body {
 .button--scrolling-container {
   position: fixed;
   bottom: 30px;
-  right: 30px;
+  right: 40px;
 }
 .button-scrolling {
   font-family: "Arimo", sans-serif;
