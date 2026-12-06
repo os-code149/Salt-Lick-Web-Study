@@ -1,3 +1,5 @@
+
+/*CONTAINERS--------------------------------------*/
 .container {
   padding: 30px 60px;
 }
@@ -139,6 +141,7 @@ body {
   margin: 30px 0px;;
 }
 
+/*BUTTON*/
 .button__text--experiences {
   font-family: "Arimo", sans-serif;
   font-weight: 600;
@@ -188,7 +191,6 @@ body {
     }
 }
 .footer-logo__border {
-  /*position: absolute;*/
   display: block;
   width: 100%;
 }
