@@ -6,7 +6,7 @@ Remaking Order Design's Salt Lick on Salt Creek website from scratch using HTML 
 Contains a completed Homepage, Experience page, and Our Story page.
 
 # License
-All images and borders are taken from the Salt Lick Website. This study is educational purposes
+All images and borders are taken from the Salt Lick Website. This study is for educational purposes
 
 
 
