@@ -1,5 +1,3 @@
-
-
 .ourstory-container {
   padding: 30px 60px 0px 60px;
 }
@@ -68,18 +66,19 @@ body {
   width: 100%;
 }
 
-
+/*FULL-BLEED-IMAGES*/
 .ourstory-img__full-bleed img{
-    display: block;
-    width: 100%;
-    /*margin-top: 100px;*/
-    margin-bottom: 80px;
+  display: block;
+  width: 100%;
+  margin-bottom: 80px;
 }
 
-
+/*BODY-TEXT*/
 .ourstory-components__body-container {
     display: flex;
     justify-content: center;
+    margin-top: 4%;
+    margin-bottom: 4%;
 }
 .ourstory-components__body-copy {
     padding: 0px 60px;
@@ -93,7 +92,7 @@ body {
   line-height: 24px;
 }
 
-DROP CAP
+/*DROP-CAP*/
 .ourstory-components__body-dropcap {
   position: relative;
   display: flex;
@@ -111,17 +110,17 @@ DROP CAP
   font-family: "Arimo", sans-serif;
   font-weight: 600;
   text-transform: uppercase;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 14.4px;
   letter-spacing: 2.1px;
 }
 
 
-
-
 /*MISSION*/
 .ourstory-img-section__mission-container {
-  padding: 30px;
+  padding: 60px;
+  padding-top: 30px;
+  padding-bottom: 30px;
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   grid-gap: 20px;
@@ -181,22 +180,20 @@ DROP CAP
 
 /*COULTER*/
 .ourstory-img-section__coulter-container {
-  padding: 30px;
+  padding: 60px;
+  padding-top: 0px;
+  padding-bottom: 0px;
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   grid-gap: 20px;
   align-items: end;
 }
-
-
 .ourstory-img-section--coulter {
   grid-column: 11 / span 2;
 }
 .ourstory-img-section__box-icon {
   width: 20%;
 }
-
-
 .ourstory-img-section--barn {
   grid-column: 1 / span 9;
   position: relative;
@@ -216,16 +213,18 @@ DROP CAP
 }
 
 
-/*Needs Fixing*/
+
 /*VISION*/
-.ourstory-img-section__values-container {
-  padding: 30px;
+.ourstory-img-section__vision-container {
+  padding: 60px;
+  padding-top: 0px;
+  padding-bottom: 30px;
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   grid-gap: 20px;
   align-items: start;
 }
-.ourstory-img-section--values {
+.ourstory-img-section--vision {
   grid-column: 1 / span 3;
   position: relative;
   display: flex;
@@ -277,11 +276,11 @@ DROP CAP
 }
 
 
-
-
 /*IMAGES*/
 .ourstory-img-section__images-container {
-  padding: 30px;
+  padding: 60px;
+  padding-top: 0px;
+  padding-bottom: 0px;
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   grid-gap: 20px;
@@ -326,14 +325,16 @@ DROP CAP
 
 
 /*VALUES*/
-.ourstory-img-section__vision-container {
-  padding: 30px;
+.ourstory-img-section__values-container {
+  padding: 60px;
+  padding-top: 0px;
+  padding-bottom: 0px;
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   grid-gap: 20px;
   align-items: start;
 }
-.ourstory-img-section--vision {
+.ourstory-img-section--values {
   grid-column: 1 / span 3;
   position: relative;
   display: flex;
@@ -385,12 +386,6 @@ DROP CAP
 }
 
 
-
-
-
-
-
-
 /*FOOTER------------------------------------------------------------------*/
 .experiences-components__footer {
   display: grid;
@@ -419,7 +414,6 @@ DROP CAP
     }
 }
 .footer-logo__border {
-  /*position: absolute;*/
   display: block;
   width: 100%;
 }
